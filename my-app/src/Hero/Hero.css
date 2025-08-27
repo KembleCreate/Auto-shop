@@ -1,0 +1,26 @@
+.heroimg {
+  background-image: url("https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg");
+  background-position: contain;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  color: white;
+}
+h1{
+    font-size: 80px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.herobtn {
+    background: green;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    width: 7rem;
+    border: 15px;
+    border-radius: 18px;
+}
